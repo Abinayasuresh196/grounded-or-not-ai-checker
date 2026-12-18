@@ -277,6 +277,8 @@ export default function App() {
         </form>
       </section>
 
+      {report && <Results key={JSON.stringify(report.summary)} report={report}/>}
+
       <section className="about reveal" id="about" aria-labelledby="about-title">
         <div className="section-heading"><div><span className="eyebrow"><span className="tiny-diamond"/> ABOUT</span><h2 id="about-title">Built to verify, not to trust.</h2></div></div>
         <div className="about-grid">
@@ -304,7 +306,6 @@ export default function App() {
         </div>
       </section>
 
-      {report && <Results key={JSON.stringify(report.summary)} report={report}/>}
     </main>
     <footer className="reveal"><div className="footer-shell"><span><Mark/> Grounded or Not</span><span>Reference grounding, not independent fact verification.</span><div className="footer-links reveal-child" style={stagger(1)}><a href="#about">About</a><a href="#faq">FAQ</a></div><button className="text-button" onClick={scrollToMethod}>Method & limitations <Icon name="arrow" size={15}/></button></div></footer>
   </>
