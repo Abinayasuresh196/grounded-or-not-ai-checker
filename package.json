@@ -1,0 +1,11 @@
+{
+  "name": "grounded-or-not",
+  "version": "1.0.0",
+  "description": "Local AI answer checker - root convenience scripts",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "preview": "cd frontend && npm run preview"
+  }
+}
